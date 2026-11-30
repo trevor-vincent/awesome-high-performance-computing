@@ -22,11 +22,11 @@ Projects that do not yet meet these criteria are welcome to be resubmitted later
 ## Disclosure
 
 Being open about your relationship to a submission helps review go faster.
-Neither of these is a reason for rejection on its own.
+Neither of these is a reason for rejection.
 
 - **Affiliation**: say so if you are the author of, employed by, or otherwise affiliated with the project or vendor you are adding.
-- **AI-generated projects**: say so if the project you are adding was written substantially by AI coding tools.
-  Such projects are held to the same inclusion criteria as any other, with particular attention to evidence of real use.
+- **AI-generated projects**: projects written substantially by AI coding tools are welcome.
+  Say so in the pull request and add the `AI-generated` tag to the entry, as described below.
 
 ## Formatting an entry
 
@@ -48,6 +48,11 @@ Neither of these is a reason for rejection on its own.
   ```
 
 - Keep descriptions short, factual, and free of marketing language.
+- If the project was written substantially by AI coding tools, add the `AI-generated` tag at the end of the entry:
+
+  ```markdown
+  - [Name](https://example.com) - One sentence describing what it is. `AI-generated`
+  ```
 
 ## Opening the pull request
 
