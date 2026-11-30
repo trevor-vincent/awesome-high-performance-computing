@@ -27,6 +27,7 @@ Neither of these is a reason for rejection.
 - **Affiliation**: say so if you are the author of, employed by, or otherwise affiliated with the project or vendor you are adding.
 - **AI-generated projects**: projects written substantially by AI coding tools are welcome.
   Say so in the pull request and add the `AI-generated` tag to the entry, as described below.
+  The tag applies to software only, not to other resources such as articles, talks, or podcasts.
 
 ## Formatting an entry
 
