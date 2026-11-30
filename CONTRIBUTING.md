@@ -15,9 +15,12 @@ A project should meet all of the following before it is added:
 - **Working**: the project is publicly available and works as described; there is no minimum age.
 - **Usable**: it has documentation that explains what it does and how to install and run it.
 - **Licensed**: it has a clear licence, or for commercial products, clear terms of use.
-- **Used by others**: there is some evidence of use beyond the author, such as issues or contributions from other people, citations, distribution packages, or a meaningful number of stars.
 
-Projects that do not yet meet these criteria are welcome to be resubmitted later.
+Nice to have, but not required:
+
+- **Used by others**: some evidence of use beyond the author, such as issues or contributions from other people, citations, distribution packages, or stars.
+
+Projects that do not yet meet the required criteria are welcome to be resubmitted later.
 
 ## Disclosure
 
