@@ -1,0 +1,57 @@
+# Contributing
+
+Thanks for helping improve this list.
+Submissions are welcome, but the list is curated: not every project or link will be accepted.
+
+## What belongs here
+
+A resource should be directly relevant to high performance computing and useful to someone working in the field.
+That includes software, hardware, vendors, books, courses, papers, talks, and communities.
+
+## Inclusion criteria for software and tools
+
+A project should meet all of the following before it is added:
+
+- **Maturity**: the project has been public for at least 3 months and is still actively maintained.
+- **Usable**: it has documentation that explains what it does and how to install and run it.
+- **Licensed**: it has a clear licence, or for commercial products, clear terms of use.
+- **Used by others**: there is some evidence of use beyond the author, such as issues or contributions from other people, citations, distribution packages, or a meaningful number of stars.
+
+Projects that do not yet meet these criteria are welcome to be resubmitted later.
+
+## Disclosure
+
+Being open about your relationship to a submission helps review go faster.
+Neither of these is a reason for rejection on its own.
+
+- **Affiliation**: say so if you are the author of, employed by, or otherwise affiliated with the project or vendor you are adding.
+- **AI-generated projects**: say so if the project you are adding was written substantially by AI coding tools.
+  Such projects are held to the same inclusion criteria as any other, with particular attention to evidence of real use.
+
+## Formatting an entry
+
+- One resource per pull request, unless the resources are closely related.
+- Check that the resource is not already listed.
+- Put the entry in the most specific section that fits.
+  If the section is in alphabetical order, keep it that way; otherwise add the entry at the end.
+- Match the format of the entries around it.
+  Most sections use:
+
+  ```markdown
+  - [Name](https://example.com) - One sentence describing what it is.
+  ```
+
+  The Cloud > Vendors section uses:
+
+  ```markdown
+  - [Name - short description of the offering](https://example.com)
+  ```
+
+- Keep descriptions short, factual, and free of marketing language.
+- Link to the project's canonical home page or repository.
+
+## Opening the pull request
+
+- Use a title of the form `Add <name>`.
+- Fill in the pull request template, including the disclosure checkboxes.
+- Rebase on the latest `main` if your branch has conflicts.
