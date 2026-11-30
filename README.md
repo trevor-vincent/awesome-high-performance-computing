@@ -18,6 +18,7 @@ A curated list of awesome high performance computing resources.
  - [People](#people)
  - [Resources](#resources)
  - [Other Curated Lists](#other-curated-lists)
+ - [Contributing](#contributing)
  - [Acknowledgements](#acknowledgements )
 
 ## General Info
@@ -952,6 +953,11 @@ Continuously updated (no single publication year):
    - [Fortran Codes On Github](https://github.com/Beliavsky/Fortran-code-on-GitHub)
    - [Fortran Tools](https://github.com/Beliavsky/Fortran-Tools)
      
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to submit a resource.
+Entries marked `AI-generated` are projects written substantially by AI coding tools.
+
 ## Acknowledgements
 
 This repo started from the great curated list https://github.com/taskflow/awesome-parallel-computing
