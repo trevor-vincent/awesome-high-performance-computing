@@ -956,7 +956,7 @@ Continuously updated (no single publication year):
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for how to submit a resource.
-Entries marked `AI-generated` are projects written substantially by AI coding tools.
+Entries marked `AI-generated` are resources produced substantially by AI tools.
 
 ## Acknowledgements
 

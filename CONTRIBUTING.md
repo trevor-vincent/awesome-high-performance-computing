@@ -28,9 +28,8 @@ Being open about your relationship to a submission helps review go faster.
 Neither of these is a reason for rejection.
 
 - **Affiliation**: say so if you are the author of, employed by, or otherwise affiliated with the project or vendor you are adding.
-- **AI-generated projects**: projects written substantially by AI coding tools are welcome.
+- **AI-generated resources**: resources produced substantially by AI tools are welcome.
   Say so in the pull request and add the `AI-generated` tag to the entry, as described below.
-  The tag applies to software only, not to other resources such as articles, talks, or podcasts.
 
 ## Formatting an entry
 
@@ -52,7 +51,7 @@ Neither of these is a reason for rejection.
   ```
 
 - Keep descriptions short, factual, and free of marketing language.
-- If the project was written substantially by AI coding tools, add the `AI-generated` tag at the end of the entry:
+- If the resource was produced substantially by AI tools, add the `AI-generated` tag at the end of the entry:
 
   ```markdown
   - [Name](https://example.com) - One sentence describing what it is. `AI-generated`

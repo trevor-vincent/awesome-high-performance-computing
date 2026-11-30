@@ -18,6 +18,6 @@
 <!-- Tick whichever apply. Neither is a reason for rejection. -->
 
 - [ ] I am the author of, or otherwise affiliated with, this project or vendor.
-- [ ] This project was written substantially by AI coding tools, and I have added the `AI-generated` tag to the entry.
+- [ ] This resource was produced substantially by AI tools, and I have added the `AI-generated` tag to the entry.
 
 Optional: evidence of use by others (issues, citations, packages, stars):
