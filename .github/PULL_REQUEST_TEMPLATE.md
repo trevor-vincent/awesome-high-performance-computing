@@ -11,7 +11,7 @@
 - [ ] I have read [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md).
 - [ ] The resource is not already on the list.
 - [ ] The entry is in the right section and matches the format of the entries around it.
-- [ ] For software and tools: the project meets the inclusion criteria (public for 3+ months, documented, licensed, used by others).
+- [ ] For software and tools: the project meets the inclusion criteria (working, documented, licensed, used by others).
 
 ## Disclosure
 
