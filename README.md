@@ -58,7 +58,7 @@ A curated list of awesome high performance computing resources.
 - [DeepSpeed](https://github.com/microsoft/DeepSpeed) - An easy-to-use deep learning optimization software suite that enables unprecedented scale and speed for Deep Learning Training and Inference
 - [DeterminedAI](https://www.determined.ai/) - Distributed deep learning
 - [Dispenso](https://github.com/facebookincubator/dispenso) - Meta/facebook C++ Task Library 
-- [Faber](https://faberlang.dev) - Experimental statically typed compute language for coding agents and human readers; tensor shapes live in the type, kernels run on CPU, CUDA and Metal device routes, and programs compile to Rust, C, Go, Swift and more
+- [Faber](https://faberlang.dev) - Experimental statically typed compute language for coding agents and human readers; tensor shapes live in the type, kernels run on CPU, CUDA and Metal device routes, and programs compile to Rust, C, Go, Swift and more `AI-generated`
 - [FastFlow](https://github.com/fastflow/fastflow) - High-performance Parallel Patterns in C++
 - [Galois](https://github.com/IntelligentSoftwareSystems/Galois) - A C++ Library to Ease Parallel Programming with Irregular Parallelism
 - [Halide](https://halide-lang.org/index.html#gettingstarted) - A language for fast, portable computation on images and tensors
@@ -222,7 +222,7 @@ A curated list of awesome high performance computing resources.
   
 #### Debugging Tools for HPC
 
-- [cuda4cpu](https://github.com/javier-cabezas/cuda4cpu) - Run CUDA and HIP programs on the CPU, unmodified, to debug kernels with gdb, AddressSanitizer and Valgrind, and find missing barriers and thread-order bugs without a GPU.
+- [cuda4cpu](https://github.com/javier-cabezas/cuda4cpu) - Run CUDA and HIP programs on the CPU, unmodified, to debug kernels with gdb, AddressSanitizer and Valgrind, and find missing barriers and thread-order bugs without a GPU. `AI-generated`
 - [ddt](https://www.arm.com/products/development-tools/server-and-hpc/forge/ddt) - A powerful debugger designed for developers to solve complex problems on multi-threaded and multi-process environments in HPC.
 - [marmot MPI checker](https://www.lrz.de/services/software/parallel/marmot/) - A tool for detecting and reporting issues in MPI (Message Passing Interface) applications.
 - [python debugging tools](https://wiki.python.org/moin/PythonDebuggingTools) - A collection of tools for debugging Python applications, including pdb and other utilities.
@@ -253,7 +253,7 @@ A curated list of awesome high performance computing resources.
 - [IBM Spectrum Scale Key Performance Indicators (KPI)](https://github.com/IBM/SpectrumScale_NETWORK_READINESS) - Provides key performance indicators for IBM Spectrum Scale, aiding in performance tuning and monitoring.
 - [Ior](https://github.com/hpc/ior) - A parallel file system I/O benchmarking tool used widely in HPC for testing storage systems.
 - [ngstress](https://github.com/ColinIanKing/stress-ng) - A versatile tool for stressing various subsystems of a computer to find hardware faults or to benchmark performance.
-- [Pantheon](https://github.com/pantheongpu/pantheon) - A diagnostics and stress-testing suite for NVIDIA and AMD GPUs that verifies its results to detect silent data corruption and reads the error counters of each card before and after a run.
+- [Pantheon](https://github.com/pantheongpu/pantheon) - A diagnostics and stress-testing suite for NVIDIA and AMD GPUs that verifies its results to detect silent data corruption and reads the error counters of each card before and after a run. `AI-generated`
 - [Hotspot](https://github.com/KDAB/hotspot/) - The Linux perf GUI for in-depth performance analysis and visualization of software behavior.
 - [HPC Challenge Benchmark Suite](https://hpcchallenge.org/hpcc/) - benchmark suite that measures a range memory access patterns across CPU/GPU nodes.
 - [mixbench](https://github.com/ekondis/mixbench) - A benchmark suite designed to evaluate CPUs and GPUs across different compute and memory operations.
@@ -285,7 +285,7 @@ A curated list of awesome high performance computing resources.
 - [OpenCL Cross-Hardware PhysX Benchmarks](https://github.com/ProjectPhysX/OpenCL-Benchmark) - Benchmark across all types of GPU, CPU
 - [MLPerf benchmarks](https://mlcommons.org/benchmarks/)
 - [Flopper.io](https://flopper.io/gpus) - Comparison of GPUs
-- [vhr-bench](https://github.com/vpshostreview/vhr-vps-benchmark) - A Bash script that benchmarks a Linux VPS or cloud node (sysbench CPU and memory, fio 4k random IOPS) in about a minute.
+- [vhr-bench](https://github.com/vpshostreview/vhr-vps-benchmark) - A Bash script that benchmarks a Linux VPS or cloud node (sysbench CPU and memory, fio 4k random IOPS) in about a minute. `AI-generated`
 
 #### IO/Visualization Tools for HPC
 - [ADIOS2](https://github.com/ornladios/ADIOS2) - The Adaptable IO System version 2, designed for flexible and efficient I/O for scientific data, supporting a wide range of HPC simulations.
