@@ -48,7 +48,6 @@ Neither of these is a reason for rejection on its own.
   ```
 
 - Keep descriptions short, factual, and free of marketing language.
-- Link to the project's canonical home page or repository.
 
 ## Opening the pull request
 
