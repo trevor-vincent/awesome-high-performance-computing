@@ -196,6 +196,7 @@ A curated list of awesome high performance computing resources.
 - [genv](https://github.com/run-ai/genv) - GPU Environment Management for managing and scheduling GPU resources.
 - [Grafana](https://github.com/grafana/grafana) - Open-source platform for monitoring and observability, visualizing metrics.
 - [grpc](https://grpc.io/) - A high-performance, open-source universal RPC framework.
+- [Horus Runtime](https://github.com/temple-compute/horus-runtime) - Reproducible scientific workflows in YAML or Python that run unchanged on a laptop, a remote machine or a Slurm cluster, with artifact tracking and incremental re-runs.
 - [HPC Rocket](https://github.com/SvenMarcus/hpc-rocket) - Allows submitting Slurm jobs in Continuous Integration (CI) pipelines.
 - [HTCondor](https://research.cs.wisc.edu/htcondor/) - An open-source high-throughput computing software framework.
 - [Jacamar-ci](https://gitlab.com/ecp-ci/jacamar-ci/-/blob/develop/README.md) - CI/CD tool designed for HPC and scientific computing workflows.
@@ -204,6 +205,7 @@ A curated list of awesome high performance computing resources.
 - [perun](https://github.com/Helmholtz-AI-Energy/perun) - Energy monitor for HPC systems, focusing on performance and energy efficiency.
 - [Prefect](https://www.prefect.io/) - A workflow management system, designed for modern infrastructure and powered by the open-source Prefect Core workflow engine.
 - [Prometheus](https://prometheus.io/) - An open-source monitoring system with a dimensional data model, flexible query language, efficient time series database and modern alerting approach.
+- [Quachem Workbench](https://github.com/quachem/quachem-workbench) - Quantum chemistry workbench that writes and submits Slurm batch scripts for PySCF and GPU4PySCF jobs and copies the results back.
 - [redun](https://github.com/insitro/redun) - Workflow engine that emphasizes simplicity, reliability, and scalability.
 - [remora](https://github.com/TACC/remora) - Tool for monitoring and reporting the performance of batch jobs on HPC systems.
 - [ruptime](https://github.com/alexmyczko/ruptime) - A utility for monitoring the status of computational jobs and systems.
@@ -219,6 +221,7 @@ A curated list of awesome high performance computing resources.
   
 #### Debugging Tools for HPC
 
+- [cuda4cpu](https://github.com/javier-cabezas/cuda4cpu) - Run CUDA and HIP programs on the CPU, unmodified, to debug kernels with gdb, AddressSanitizer and Valgrind, and find missing barriers and thread-order bugs without a GPU.
 - [ddt](https://www.arm.com/products/development-tools/server-and-hpc/forge/ddt) - A powerful debugger designed for developers to solve complex problems on multi-threaded and multi-process environments in HPC.
 - [marmot MPI checker](https://www.lrz.de/services/software/parallel/marmot/) - A tool for detecting and reporting issues in MPI (Message Passing Interface) applications.
 - [python debugging tools](https://wiki.python.org/moin/PythonDebuggingTools) - A collection of tools for debugging Python applications, including pdb and other utilities.
@@ -386,6 +389,7 @@ A curated list of awesome high performance computing resources.
 ### Cloud
 
 - [Awesome Cloud HPC](https://github.com/kjrstory/awesome-cloud-hpc)
+- [ComputeFinder free compute directory](https://computefinder.net/free-compute) - Dated, source linked guide to more than 50 free and funded compute programmes (national HPC allocations, EuroHPC AI Factories, research cloud credits), with eligibility and official next steps.
 
 #### Vendors
 
@@ -405,6 +409,7 @@ A curated list of awesome high performance computing resources.
 - [Lium - GPU marketplace, RTX 3090 to 8x B300 hosts, billed per second](https://lium.io/?utm_source=awesome-hpc&utm_medium=listing)
 - [gpu.nz - GPU cloud, RTX 3060 to H200/B200, billed per minute](https://gpu.nz/en)
 - [CloudGPU - GPU cloud, RTX 3090 to RTX 5090 and A100 80G, billed per minute](https://cloudgpu.app/?utm_source=github&utm_medium=referral&utm_campaign=202611_seg10_student&utm_content=gh_awesome_hpc)
+- [Apidly Cloud - managed GPU servers with ready-made AI templates, billed per second](https://apidly.com/?utm_source=github&utm_medium=directory&utm_campaign=awesome-hpc)
 - [GPUwerk - GPU cloud, dedicated NVIDIA DGX Spark (GB10, 128 GB unified memory), billed per minute](https://gpuwerk.com/)
 
 #### Articles/Papers
