@@ -228,6 +228,7 @@ A curated list of awesome high performance computing resources.
 - [python debugging tools](https://wiki.python.org/moin/PythonDebuggingTools) - A collection of tools for debugging Python applications, including pdb and other utilities.
 - [seer modern gui for gdb](https://github.com/epasveer/seer) - A graphical user interface for GDB, aiming to improve the debugging experience with modern features and visuals.
 - [Summary of C/C++ debugging tools](http://pramodkumbhar.com/2018/06/summary-of-debugging-tools/) - An overview of various debugging tools available for C/C++ applications, focusing on HPC environments.
+- [syncsan](https://github.com/ShreshthRajan/syncsan) - A data race detector for CUDA kernels that synchronize between thread blocks, built on NVBit and checked against the PTX memory model. `AI-generated`
 - [totalview](https://totalview.io/) - A comprehensive source code analysis and debugging tool designed for complex software running on HPC systems, supporting a wide range of languages and architectures.
 
 
@@ -939,6 +940,7 @@ Continuously updated (no single publication year):
 
 #### Games/Challenges
   - [Deadlock empire - practice concurrency](https://github.com/deadlockempire/deadlockempire.github.io)
+  - [PTX Puzzles - practice GPU memory-model synchronization](https://github.com/ShreshthRajan/ptx-puzzles) `AI-generated`
   - [Sad Server - practice linux server management](https://sadservers.com/scenarios)
   - [Vim Adventures](https://vim-adventures.com/)
     
