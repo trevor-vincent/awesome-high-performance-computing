@@ -432,6 +432,10 @@ A curated list of awesome high performance computing resources.
 
 - [Intel Cluster Ready](https://en.wikipedia.org/wiki/Intel_Cluster_Ready)
 
+### Cooling
+
+- [Liquid Cooling Guide](https://liquidcoolingguide.com/engineering/) - Rack-level liquid cooling worked in the open: load budgets, coolant flow, heat capture split, derating and room heat, each with a live calculator, in a sourced guide to direct-to-chip cooling. `AI-generated`
+
 ### Student Opportunities / Workshops
 
 - [Supercomputing Conference Student Opportunities](https://sc21.supercomputing.org/program/studentssc/)
