@@ -413,6 +413,7 @@ A curated list of awesome high performance computing resources.
 - [CloudGPU - GPU cloud, RTX 3090 to RTX 5090 and A100 80G, billed per minute](https://cloudgpu.app/?utm_source=github&utm_medium=referral&utm_campaign=202611_seg10_student&utm_content=gh_awesome_hpc)
 - [Apidly - AI developer platform with ready-made AI templates](https://apidly.com/?utm_source=github&utm_medium=directory&utm_campaign=awesome-hpc)
 - [GPUwerk - GPU cloud, dedicated NVIDIA DGX Spark (GB10, 128 GB unified memory), billed per minute](https://gpuwerk.com/)
+- [EverXCloud - GPU cloud, NVIDIA B300 288 GB, H200 and RTX PRO 6000, billed per second, plus a host marketplace](https://everxcloud.ai/en)
 
 #### Articles/Papers
 - [The use of Microsoft Azure for high performance cloud computing – A case study](https://www.diva-portal.org/smash/get/diva2:1704798/FULLTEXT01.pdf)
