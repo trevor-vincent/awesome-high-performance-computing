@@ -287,6 +287,7 @@ A curated list of awesome high performance computing resources.
 - [MLPerf benchmarks](https://mlcommons.org/benchmarks/)
 - [Flopper.io](https://flopper.io/gpus) - Comparison of GPUs
 - [vhr-bench](https://github.com/vpshostreview/vhr-vps-benchmark) - A Bash script that benchmarks a Linux VPS or cloud node (sysbench CPU and memory, fio 4k random IOPS) in about a minute. `AI-generated`
+- [pairbench](https://github.com/eugo-inc/pairbench) - A command-line tool that tells real performance differences from noise with paired, alternating rounds, a measured noise floor and exact p-values.
 
 #### IO/Visualization Tools for HPC
 - [ADIOS2](https://github.com/ornladios/ADIOS2) - The Adaptable IO System version 2, designed for flexible and efficient I/O for scientific data, supporting a wide range of HPC simulations.
@@ -413,6 +414,7 @@ A curated list of awesome high performance computing resources.
 - [CloudGPU - GPU cloud, RTX 3090 to RTX 5090 and A100 80G, billed per minute](https://cloudgpu.app/?utm_source=github&utm_medium=referral&utm_campaign=202611_seg10_student&utm_content=gh_awesome_hpc)
 - [Apidly - AI developer platform with ready-made AI templates](https://apidly.com/?utm_source=github&utm_medium=directory&utm_campaign=awesome-hpc)
 - [GPUwerk - GPU cloud, dedicated NVIDIA DGX Spark (GB10, 128 GB unified memory), billed per minute](https://gpuwerk.com/)
+- [EverXCloud - GPU cloud, NVIDIA B300 288 GB, H200 and RTX PRO 6000, billed per second, plus a host marketplace](https://everxcloud.ai/en)
 - [Eugo - The Performance Cloud. Making High Performance Computing the default for AI, agents, scientific discovery, and enterprise data](https://eugo.io/)
 
 #### Articles/Papers
@@ -432,6 +434,10 @@ A curated list of awesome high performance computing resources.
 ### Certification
 
 - [Intel Cluster Ready](https://en.wikipedia.org/wiki/Intel_Cluster_Ready)
+
+### Cooling
+
+- [Liquid Cooling Guide](https://liquidcoolingguide.com/engineering/) - Rack-level liquid cooling worked in the open: load budgets, coolant flow, heat capture split, derating and room heat, each with a live calculator, in a sourced guide to direct-to-chip cooling. `AI-generated`
 
 ### Student Opportunities / Workshops
 
