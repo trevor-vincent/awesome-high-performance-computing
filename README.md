@@ -309,6 +309,7 @@ A curated list of awesome high performance computing resources.
  - [trilinos](https://trilinos.github.io/)
  - [tnl project](https://tnl-project.org/)
  - [RunMat](https://github.com/runmat-org/runmat) - MATLAB-syntax runtime with automatic CPU/GPU execution and fused array math kernels.
+ - [VSL](https://github.com/vlang-science/vsl) - Scientific computing library for the V programming language: native BLAS, FFT, statistics, numerical integration, differentiation and fitting
  
 #### Misc.
  - [mimalloc memory allocator](https://github.com/microsoft/mimalloc)
