@@ -309,6 +309,7 @@ A curated list of awesome high performance computing resources.
  - [trilinos](https://trilinos.github.io/)
  - [tnl project](https://tnl-project.org/)
  - [RunMat](https://github.com/runmat-org/runmat) - MATLAB-syntax runtime with automatic CPU/GPU execution and fused array math kernels.
+ - [VSL](https://github.com/vlang-science/vsl) - Scientific computing library for the V programming language: native BLAS, FFT, statistics, numerical integration, differentiation and fitting
  
 #### Misc.
  - [mimalloc memory allocator](https://github.com/microsoft/mimalloc)
@@ -415,7 +416,8 @@ A curated list of awesome high performance computing resources.
 - [Apidly - AI developer platform with ready-made AI templates](https://apidly.com/?utm_source=github&utm_medium=directory&utm_campaign=awesome-hpc)
 - [GPUwerk - GPU cloud, dedicated NVIDIA DGX Spark (GB10, 128 GB unified memory), billed per minute](https://gpuwerk.com/)
 - [EverXCloud - GPU cloud, NVIDIA B300 (270 GB usable of 288 GB), H200 and RTX PRO 6000, billed per second, plus a host marketplace](https://everxcloud.ai/en)
-- [Eugo - The Performance Cloud. Making High Performance Computing the default for AI, agents, scientific discovery, and enterprise data](https://eugo.io/)
+- [Eugo](https://eugo.io/) - The Performance Cloud. Making High Performance Computing the default for AI, agents, scientific discovery, and enterprise data.
+- [Runcrate - AI cloud with on-demand NVIDIA B300, B200, H200, H100, A100, RTX PRO 6000, RTX 5090, and AMD MI300X GPUs, $0 egress, CLI and MCP server](https://www.runcrate.ai)
 
 #### Articles/Papers
 - [The use of Microsoft Azure for high performance cloud computing – A case study](https://www.diva-portal.org/smash/get/diva2:1704798/FULLTEXT01.pdf)
