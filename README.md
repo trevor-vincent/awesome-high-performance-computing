@@ -109,6 +109,7 @@ A curated list of awesome high performance computing resources.
 - [ROCM](https://rocmdocs.com/en/latest/) - First open-source software development platform for HPC/Hyperscale-class GPU computing
 - [RS MPI](https://rsmpi.github.io/rsmpi/mpi/index.html) - Rust bindings for MPI
 - [Scalix](https://github.com/NAGAGroup/Scalix) - Data parallel computing framework
+- [SGLang](https://github.com/sgl-project/sglang) — High-performance serving framework for large language models and vision-language models. | `LLM serving` `GPU`
 - [Simgrid](https://simgrid.org/) - Simulate cluster/HPC environments
 - [SkelCL](https://skelcl.github.io/) - A Skeleton Library for Heterogeneous Systems
 - [STAPL](https://parasol.tamu.edu/stapl/) - Standard Template Adaptive Parallel Programming Library in C++
