@@ -224,6 +224,7 @@ A curated list of awesome high performance computing resources.
 
 - [cuda4cpu](https://github.com/javier-cabezas/cuda4cpu) - Run CUDA and HIP programs on the CPU, unmodified, to debug kernels with gdb, AddressSanitizer and Valgrind, and find missing barriers and thread-order bugs without a GPU. `AI-generated`
 - [ddt](https://www.arm.com/products/development-tools/server-and-hpc/forge/ddt) - A powerful debugger designed for developers to solve complex problems on multi-threaded and multi-process environments in HPC.
+- [gpuemu](https://github.com/skelf-labs/gpuemu) - A correctness checker for CUDA and Triton kernels that fuzzes operator-aware shapes against an fp64 CPU reference, so the check itself needs no GPU, and replays each failure from its seed. `AI-generated`
 - [marmot MPI checker](https://www.lrz.de/services/software/parallel/marmot/) - A tool for detecting and reporting issues in MPI (Message Passing Interface) applications.
 - [python debugging tools](https://wiki.python.org/moin/PythonDebuggingTools) - A collection of tools for debugging Python applications, including pdb and other utilities.
 - [seer modern gui for gdb](https://github.com/epasveer/seer) - A graphical user interface for GDB, aiming to improve the debugging experience with modern features and visuals.
