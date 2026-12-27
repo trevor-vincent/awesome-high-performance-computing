@@ -770,6 +770,7 @@ Continuously updated (no single publication year):
 - [Building your own HPC using ebay parts](https://www.reddit.com/r/HPC/comments/1m7la7z/building_my_own_hpc_using_ebay_parts_beginner_tips/)
 - [Magic Castle - Terraform modules to replicate HPC in cloud](https://github.com/ComputeCanada/magic_castle)
 - [FireHPC](https://github.com/rackslab/FireHPC)
+- [slurm-docker-practice-lab](https://github.com/mshew001/slurm-docker-practice-lab) - A 3-node Slurm 24.11 practice cluster that runs on a laptop with Docker Compose, for learning Slurm commands and basic node administration.
   
 #### Forums
  - [r/hpc](https://www.reddit.com/r/HPC/)
