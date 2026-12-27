@@ -288,6 +288,7 @@ A curated list of awesome high performance computing resources.
 - [Flopper.io](https://flopper.io/gpus) - Comparison of GPUs
 - [vhr-bench](https://github.com/vpshostreview/vhr-vps-benchmark) - A Bash script that benchmarks a Linux VPS or cloud node (sysbench CPU and memory, fio 4k random IOPS) in about a minute. `AI-generated`
 - [pairbench](https://github.com/eugo-inc/pairbench) - A command-line tool that tells real performance differences from noise with paired, alternating rounds, a measured noise floor and exact p-values.
+- [gpu-cluster-health-check](https://github.com/mshew001/gpu-cluster-health-check) - A Bash health check for NVIDIA GPU nodes that reports GPU visibility, ECC and row remapping, PCIe link width, persistence mode, and Xid errors.
 
 #### IO/Visualization Tools for HPC
 - [ADIOS2](https://github.com/ornladios/ADIOS2) - The Adaptable IO System version 2, designed for flexible and efficient I/O for scientific data, supporting a wide range of HPC simulations.
