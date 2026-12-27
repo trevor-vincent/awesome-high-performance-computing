@@ -853,6 +853,7 @@ Continuously updated (no single publication year):
 #### Interview Preparation
   - [Reddit Entry Level HPC interview help](https://www.reddit.com/r/HPC/comments/nhpdfb/entrylevel_hpc_job_interview/)
   - [Reddit HPC Admin Interview help](https://www.reddit.com/r/HPC/comments/1lq3pjp/need_advice_upcoming_hpc_admin_interview/)
+  - [HPC & AI Infrastructure Interview Prep](https://github.com/mshew001/hpc-ai-infra-interview-prep) - 25 practical interview questions with full answers covering Linux, Slurm, GPU health and Xid errors, NCCL, InfiniBand, and cluster operations.
     
 #### Organizations
   - [Prace](https://prace-ri.eu/)
